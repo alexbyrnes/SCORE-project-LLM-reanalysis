@@ -3,6 +3,7 @@
 A prompt to pull direction of errors (towards or away from publishability) found in the DARPA SCORE project. Tested in ChatGPT, Claude, Grok, and Gemini in December 2026.
 
 
+```
 Analyze the data from Miske et al. (2026), “Investigating the reproducibility of the social and behavioural sciences,” the DARPA SCORE study.
 
 Research question: When published results cannot be reproduced, are the original p-values more often smaller or larger than the reproduced p-values?
@@ -45,3 +46,5 @@ Provide:
 Distinguish reproducibility discrepancies from demonstrated researcher errors. Discuss publication selection and dependence between claims from the same paper.
 
 Actually retrieve the data and execute the calculations. Do not invent results or conceal data-access limitations. Prioritize simplicity, transparency, and independent verifiability.
+
+```
